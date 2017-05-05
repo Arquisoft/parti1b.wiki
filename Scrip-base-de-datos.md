@@ -1,4 +1,4 @@
-PostgresSQL VM -> 35.157.35.102
+PostgresSQL VM -> 35.157.35.10
 
 CREATE TABLE ciudadano( 
 id bigint PRIMARY KEY NOT NULL,
