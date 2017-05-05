@@ -26,3 +26,13 @@ idCiudadano bigint REFERENCES ciudadano,
 date DATE,
 text varchar(200),
 numero_votos bigint);
+
+CREATE TABLE voteComment(
+id bigint PRIMARY KEY NOT NULL,
+idComentario bigint REFERENCES comentario,
+idCiudadano bigint REFERENCES ciudadano);
+
+CREATE TABLE voteSuggestion(
+id bigint PRIMARY KEY NOT NULL,
+idCiudadano bigint REFERENCES ciudadano,
+idSugerencia bigint REFERENCES sugerencia)
